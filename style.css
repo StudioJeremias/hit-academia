@@ -228,3 +228,4 @@ figcaption{font-size:.88rem;color:var(--suave);padding-top:10px}
 @media(max-width:560px){.oq:not(.oq--l) .oq__g{grid-template-columns:1fr}.oq:not(.oq--l) .oq__g li{padding:20px 0 18px;border-left:0}.oq:not(.oq--l) .oq__g li+li{border-top:1px solid #00000040}.oq__n,.oq__m{margin-bottom:10px}}
 .oq .btn{background:var(--preto);color:var(--ouro)}
 @media(max-width:700px){.dia__h{font-size:.75rem}}
+.p{padding-top:.24em;margin-top:-.24em}
